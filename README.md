@@ -9,6 +9,11 @@ Streamlit web application.
 
 ---
 
+## 🌐 Live Demo
+https://student-performance-app-vikram.streamlit.app
+
+---
+
 ## 1. Problem Statement
 
 Educational institutes need an early, data-driven way to identify students who may need academic
